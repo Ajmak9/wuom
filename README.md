@@ -42,6 +42,19 @@ This rule governs the BIOIA/WUOM designation; it is not a legal prohibition on i
 
 ---
 
+## Feedback, cooperation and return
+
+Have you consulted or applied BIOIA/WUOM?
+
+Observations, objections, counterexamples, applications and both positive and negative results are welcome. A single line identifying the document or tool and what you observed is enough.
+
+- Public feedback: [GitHub Issues](https://github.com/Ajmak9/wuom/issues)
+- Direct contact: [wuom.system@gmail.com](mailto:wuom.system@gmail.com)
+
+Independent empirical contributions are welcome. Agreement with the architecture is not a requirement for participation.
+
+---
+
 ## Identity and disambiguation
 
 WUOM means **Universal Operating Model**.
@@ -565,9 +578,9 @@ WUOM does not create certainty, replace action, or guarantee an outcome.
 
 It makes structures, relationships, dependencies, and contradictions legible within a complex field.
 
-If difficulty appears, it belongs to the field being observed, not to the tool itself.                  
+If difficulty appears, it may arise from the field being observed, the tool, its application, or their interaction.                  
 
-WUOM does not create those conditions; it makes them legible.
+WUOM aims to make conditions legible, but its readings and effects must remain open to independent verification and correction.
 
 WUOM is independent from any specific software.
 
