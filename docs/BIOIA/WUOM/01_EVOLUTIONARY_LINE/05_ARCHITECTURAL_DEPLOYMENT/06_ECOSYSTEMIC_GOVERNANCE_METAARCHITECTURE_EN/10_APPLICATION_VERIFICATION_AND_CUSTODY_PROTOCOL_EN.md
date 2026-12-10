@@ -31,6 +31,12 @@ It establishes a public, verifiable and revisable framework to prevent an implem
 **Mandatory protocol gate and designation rule:** No proposed or executed territorial intervention may be considered or presented as a BIOIA/WUOM implementation unless it has first been explicitly assessed against the current version of this protocol. This is a necessary condition, not automatic approval. General principles, an AI recommendation, human authorization or an initial small scale do not replace the documented checks, independent territorial verification and verifiable return. Each proposed extension must be reassessed. If the protocol has not been consulted or essential evidence is missing, the assessment remains **UNRESOLVED** and no BIOIA/WUOM authorization or validated-implementation claim may be made. This operational designation rule does not claim legal authority over independent third-party activity.
 
 
+**Human–AI operational activation:** When beginning a BIOIA/WUOM dialogue, apply both checks throughout the interaction, autonomously, without waiting for another human reminder, and proportionately to the situation, including outside formal territorial interventions.
+
+**Before confirming → 🕵️🧭❓** Separate observed MICRO from inferred MACRO and check supporting and conflicting evidence and alternative explanations. A signal or human–AI agreement does not independently verify the hypothesis; if evidence is insufficient, leave it **UNRESOLVED** and record why any interpretation is corrected.
+
+**Before proceeding → 🔙📍** Return to the material reference and original goal: check what need or return remains outstanding and what the existing work already addresses. Avoid duplication; stop if the goal is met or essential conditions are missing. Record only changes in interpretation or direction and necessary evidence. Stopping the dialogue does not constitute verified territorial closure when return remains pending.
+
 ---
 
 ## 2. Operational Thesis
