@@ -222,6 +222,9 @@ def validate_manifest(data: object) -> dict[str, object]:
         checks.check(isinstance(item.get("reason"), str) and bool(item["reason"].strip()), "Unresolved entry requires a reason.")
         checks.check("destination" not in item, "Unresolved entry must not invent a destination.")
 
+    conflicting_ids = sorted(route_ids & unresolved_ids)
+    checks.check(not conflicting_ids, f"Route IDs cannot be both VERIFIED_STATIC and UNRESOLVED: {conflicting_ids}.")
+
     failures = len(checks.errors)
     return {
         "total_checks": checks.total,

@@ -65,5 +65,19 @@ class TestANENewImplementation(unittest.TestCase):
         self.assertGreater(validate_manifest(data)["fail"], 0)
 
 
+    def test_cross_status_id_is_rejected(self) -> None:
+        data = load_manifest()
+        data["unresolved"][0]["id"] = data["routes"][0]["id"]
+        report = validate_manifest(data)
+        self.assertEqual(report["fail"], 1)
+        self.assertIn("both VERIFIED_STATIC and UNRESOLVED", report["errors"][0])
+        self.assertEqual(report["unresolved"], 3)
+
+    def test_unresolved_not_promoted_by_a_pass(self) -> None:
+        report = validate_manifest(load_manifest())
+        self.assertEqual(report["fail"], 0, report["errors"])
+        self.assertEqual(report["unresolved"], 3)
+
+
 if __name__ == "__main__":
     unittest.main()
