@@ -50,5 +50,7 @@ It strengthens the dialogue between territory, biodiversity, people and artifici
 Without territorial return there is only extraction.
 With verified return the ecosystem learns collectively.
 ________________________________________
+[Node Bee v0.1 — public application](../BIOIA/WUOM/04_APPLICATIONS/NODE_BEE_v0.1.md)
+
 Version: v1.0
 BIOIA / WUOM

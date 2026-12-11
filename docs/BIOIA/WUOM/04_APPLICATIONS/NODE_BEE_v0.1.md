@@ -5,7 +5,7 @@
 ![Status](https://img.shields.io/badge/status-public_v0.1-green)
 ![BIOIA](https://img.shields.io/badge/BIOIA-Application-2E8B57)
 ![WUOM](https://img.shields.io/badge/WUOM-Operational_Framework-4B6CB7)
-![Territory](https://img.shields.io/badge/Territory-Verified-success)
+![Territorial Return — Under Evaluation](https://img.shields.io/badge/Territorial%20Return-Under%20Evaluation-yellow)
 ![AI](https://img.shields.io/badge/AI-Situated-blue)
 ![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey)
 
@@ -20,6 +20,8 @@ It is **not** a technological beehive, a drone network, or a robotic system.
 The objective is to improve territorial interpretation while respecting ecological integrity, scientific verification, and ethical governance.
 
 ---
+
+[Bee Node Tree v1.0](../../../BIOIA_WUOM_TREE_FAMILY_v1.0/11_BEE_NODE_TREE_v1.0.md)
 
 ## Operational Flow
 
