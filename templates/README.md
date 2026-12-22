@@ -1,22 +1,17 @@
+# WUOM templates
 
-# WUOM Templates
-
-This folder contains the operational templates of WUOM.
+Choose a file according to your question. Download the raw XCF file, open it in GIMP and work on a copy.
 
 ## Geometries
 
-- MODULAR_BASE.xcf → simple structures (3x3)
-- MATRIX_BASE.xcf → complex systems (8x8)
-- SPHERICA_BASE.xcf → multidimensional relationships (continuous field, 9:16)
+- [Modular](MODULAR_BASE.xcf) · Arrange individual elements in a 3×3 grid.
+- [Matrix](MATRIX_BASE.xcf) · Explore relationships in an 8×8 grid.
+- [Spherica](SPHERICA_BASE.xcf) · Examine a continuous field in a 9:16 format.
 
 ## Extended
 
-- (available via Gumroad)
+[Download the Extended master](WUOM_EXTENDED.xcf) to compare the three geometries on one canvas. Toggle `01_modular`, `02_matrix` and `03_spherica` separately or together. Use `04_flow` to trace changes. The two background layers are `00_base` and `Fondo`.
 
-## Notes
+[See an olive grove example](../examples/example_olivar_extended.md) or [use the written observation template](../template/observation_template.md).
 
-Advanced templates available on Gumroad-
-
-These templates require GIMP or compatible software.
-
-WUOM is learned by applying these structures to real situations.
+Check the relationships you draw against evidence from the place or situation you are studying. Revise your reading if observations contradict it.

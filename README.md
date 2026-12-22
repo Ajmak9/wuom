@@ -162,9 +162,7 @@ WUOM is learned through use.
 
 ## Access WUOM
 
-### Carrd
-
-👉 https://wuom.carrd.co
+Start with the [public BIOIA/WUOM guide](https://web.bioiawuom.org/guia?lang=en). You can use it without a purchase, an AI assistant or a graphics editor.
   
 ### Notion
 
@@ -174,26 +172,13 @@ WUOM is learned through use.
 
 - ES → https://fuschia-wineberry-c88.notion.site/WUOM-ES-32801379e35c8068bc47c6fa97613183?pvs=143
 
-### Gumroad
-## Access
+### Tools for a specific question
 
-- **WUOM Color Lens** — functional color-reading tool
-   → https://roblesrionegro.gumroad.com/l/yiiju
-  
-- **WUOM Core** — Modular · Matrix · Spherica
-   → https://roblesrionegro.gumroad.com/l/jxirvw
-  
-- **WUOM Extended** — operational layer
-   → https://roblesrionegro.gumroad.com/l/xaiomm
-  
-- **WUOM Complete** — Color Lens · Core · Extended
-   → https://roblesrionegro.gumroad.com/l/hfmse
-    
- ### WUOM Void Orientation 
-Advanced orientation module for incomplete, ambiguous or saturated fields.  
-Recommended as an continuation of WUOM and Color Lens, not as a first entry point into the system.
- → https://roblesrionegro.gumroad.com/l/zfmka
- 
+- **Organize a situation** with the [written observation template](template/observation_template.md) or one of the [three editable geometries](templates/).
+- **Compare layers** in [Extended (GIMP)](templates/WUOM_EXTENDED.xcf). See the [olive grove example](examples/example_olivar_extended.md).
+- **Observe color** with the [Color Lens manual (PDF)](docs/WUOM_Color_Lens.pdf).
+- **Work with uncertainty** using the [Void Orientation field guide and limits](docs/Void-Orientation/).
+
 ## Multi-Scale Operational Ecosystem
 
 WUOM works as an operational ecosystem rather than a fixed methodology.
@@ -556,21 +541,15 @@ The wider field emerges progressively through connected observation.
 
 ### Individual geometries
 
-- **WUOM Modular** → https://roblesrionegro.gumroad.com/l/bwscsi
-
-- **WUOM Matrix** → https://roblesrionegro.gumroad.com/l/zlztg
-
-- **WUOM Spherica** → https://roblesrionegro.gumroad.com/l/bajthx
-  
-- BIO → https://roblesrionegro.gumroad.com/
+- [Modular](templates/MODULAR_BASE.xcf) · Place elements in a 3×3 grid.
+- [Matrix](templates/MATRIX_BASE.xcf) · Map relationships in an 8×8 grid.
+- [Spherica](templates/SPHERICA_BASE.xcf) · Explore a continuous field.
 
 ---
 
 ## Notes
 
-Templates may require tools such as:
-- GIMP 
-- Word or compatible editors
+Use GIMP to edit XCF files. For a written reading, copy the [observation template](template/observation_template.md) into a text editor.
   
 ## Note on use
 
@@ -611,11 +590,7 @@ WUOM is organized into three main layers:
   Visual representations of the operational geometries.
 
 - **Templates** → [`/templates`](templates/) 
-  Operational master files for applying WUOM in practice.
-  
-  BASE templates available here.
-  
-  MASTER templates available via Gumroad.
+  Editable GIMP files for the three geometries and Extended.
 
 ---
 
@@ -631,7 +606,7 @@ WUOM is organized into three main layers:
   
 - [EXTENDED_flat.pdf](docs/EXTENDED_flat.pdf)
 
-### Images
+### Images and examples
 
 - [01_modular.png](images/01_modular.png)
   
@@ -639,7 +614,7 @@ WUOM is organized into three main layers:
   
 - [03_spherica.png](images/03_spherica.png)
 
-- [04_extended_flow.png](images/04_extended_flow.png)
+- [Extended example in an olive grove](examples/example_olivar_extended.md)
 
 ### Templates
 
@@ -649,10 +624,9 @@ WUOM is organized into three main layers:
 
 - [SPHERICA_BASE.xcf](templates/SPHERICA_BASE.xcf)
 
-The BASE templates reveal the structure.
-The MASTER templates enable operation.
+- [WUOM_EXTENDED.xcf](templates/WUOM_EXTENDED.xcf)
 
-MASTER templates available via Gumroad.
+Work on a copy in GIMP. A diagram records your interpretation. Check the relationships it suggests against observations before acting, then review the effects of your decision.
 
 This example shows how WUOM can be applied to a real environment: an olive grove.
 
@@ -745,6 +719,8 @@ A minimal written interface to use WUOM through its core structures.
 
 # WUOM Color Lens
 
+[Open the Color Lens manual (PDF)](docs/WUOM_Color_Lens.pdf) for a reading template, a worked example and an optional AI prompt.
+
 WUOM Color Lens is a practical tool to observe what color does in an image.
 
 It focuses on how color behaves within a specific context.
@@ -766,7 +742,7 @@ WUOM Color Lens can be used independently or alongside WUOM.
 
 Preview examples:
 
-(see images in /examples)
+
 <img width="734" height="979" alt="01_SOL_ROJO_EN_HORIZONTE-ENCENDIDO" src="https://github.com/user-attachments/assets/bfc59799-8f79-42f3-ae92-2bfa8d420705" />
 
 <img width="959" height="959" alt="02_CIELO_REFLEJADO_EN-AGUA" src="https://github.com/user-attachments/assets/9a831234-56f8-493c-90f1-5d5cc1ced89f" />
@@ -979,7 +955,7 @@ Website: https://bioiawuom.org
 Documentation: Notion
 Technical Repository: GitHub
 Scientific Publications: Zenodo
-Operational Resources: Gumroad
+Operational Resources: [WUOM tools](#access-wuom)
 Public Articles: Medium
 Related Publication
 

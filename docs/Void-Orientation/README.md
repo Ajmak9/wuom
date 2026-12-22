@@ -44,6 +44,10 @@ WUOM Void Orientation is a structural reading and orientation framework.
 It is not a medical, psychological, legal or therapeutic tool.  
 It does not replace professional care, human support or real-life relationships.
 
-## Availability
+## Field guide and limits
 
-WUOM Void Orientation is available as a structured PDF module on Gumroad.
+Read [Scope and Limits (PDF), section 6, page 4](04_SCOPE_AND_LIMITS_VOID_ORIENTATION_v0.1.pdf#page=4) before using the [Field Guide (PDF)](02_WUOM_VOID_ORIENTATION_FIELD_GUIDE_v0.1.pdf).
+
+**When to pause.** Section 12 of the original v0.1 Field Guide contains only a heading. The pause criteria are in section 6 of Scope and Limits. Pause if the analysis becomes circular, increases confusion or leaves you without enough support.
+
+Use the worksheet in section 13 of the Field Guide to record what is clear, what remains unknown and which next step is viable. Leave the question open if the evidence is insufficient.
