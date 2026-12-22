@@ -50,5 +50,26 @@ What can be done without forcing?
 
 ---
 
+## Verification and return (optional for a first reading)
+
+Use these questions with any geometry. Record only the evidence you need and the reasons for any change in direction.
+
+### Before acting
+
+- **MICRO · Observation** — What did you observe directly, where and when?
+- **MACRO · Interpretation** — What do you infer? What evidence supports or challenges that reading? What else could explain it?
+- **UNRESOLVED** — What remains unknown? What risks or missing conditions call for a pause?
+- **Expected return** — What should improve for the people and territory concerned? What is the starting point, and who will check for change, how and when?
+
+### During and after action
+
+- **Observed effects** — What changed compared with the starting point? Who benefited, who bore the costs and what unintended effects appeared?
+- **Verified return** — What benefit can be independently verified in the territory? If evidence is insufficient, keep the question **UNRESOLVED**.
+- **Correction** — What should continue, change or stop? Which observation led you to revise your reading or action?
+
+Before presenting an action as a BIOIA/WUOM implementation, assess it against the full [Application, Verification and Custody Protocol](../docs/BIOIA/WUOM/01_EVOLUTIONARY_LINE/05_ARCHITECTURAL_DEPLOYMENT/06_ECOSYSTEMIC_GOVERNANCE_METAARCHITECTURE_EN/10_APPLICATION_VERIFICATION_AND_CUSTODY_PROTOCOL_EN.md). Completing this worksheet alone does not validate an implementation.
+
+---
+
 WUOM exists. 
 It is understood by using it. 
