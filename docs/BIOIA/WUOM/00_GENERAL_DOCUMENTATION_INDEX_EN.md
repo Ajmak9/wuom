@@ -192,8 +192,10 @@ Public function: provide operational geometries and instruments for organizing c
 - [Documentation archive](https://github.com/Ajmak9/wuom/tree/main/docs)
 - [Images archive](https://github.com/Ajmak9/wuom/tree/main/images)
 - [Templates archive](https://github.com/Ajmak9/wuom/tree/main/templates)
-- [WUOM public access](https://wuom.carrd.co)
-- [WUOM / BIOIA tools on Gumroad](https://roblesrionegro.gumroad.com)
+- [Written observation template](../../../template/observation_template.md)
+- [Color Lens manual](../../WUOM_Color_Lens.pdf)
+- [Void Orientation field guide and limits](../../Void-Orientation/README.md)
+- [Territorial GIS Atlas and climate example](04_APPLICATIONS/01_TERRITORIAL_GIS_APPLICATION/README.md#application-modules)
 
 WUOM provides access and operational reading.  
 BIOIA provides the situated field in which that reading acquires meaning and responsibility.

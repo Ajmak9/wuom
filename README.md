@@ -614,7 +614,7 @@ WUOM is organized into three main layers:
   
 - [03_spherica.png](images/03_spherica.png)
 
-- [Extended example in an olive grove](examples/example_olivar_extended.md)
+- [Extended flow diagram](images/04_extended_flow.png) · [Olive grove example](examples/example_olivar_extended.md)
 
 ### Templates
 
@@ -1010,7 +1010,7 @@ WUOM is understood through use, not explanation.
 
 ## License
 
-Open structure. Use, adapt, and apply. 
+See the [repository license notice](docs/EVA_W_WUOM_BIOIA/LICENSE.md) and check the notice in each file. The Modular, Matrix, Spherica and Extended geometry PDFs carry individual copyright notices.
 
 ## [LinkedIn](https://www.linkedin.com/in/alé-robles-rionegro) 
 

@@ -1,6 +1,6 @@
 # Opening the Architecture
 
-![alt text](01_OPEN_THE_ARCHITECTURE_EN-1.png)
+![Opening the BIOIA / WUOM architecture](01_OPEN_THE_ARCHITECTURE_EN.png)
 
 *An open architecture does not guarantee utility, but it creates the conditions for it to emerge.*
 
@@ -217,9 +217,9 @@ It presents the overall journey and allows entry according to need.
 
 It brings together indexes, documents, images, versions and public memory.
 
-### Gumroad Distributes Derived Tools
+### GitHub Provides the Tools
 
-It provides access to specific instruments without turning the entire core into a product.
+Start with the [written observation template](../template/observation_template.md) or choose an [editable geometry](../templates/README.md).
 
 ### LinkedIn Opens Conversation
 

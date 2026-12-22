@@ -235,7 +235,7 @@ Return verifies both.
 
 ## links
 
-- [LinkedIn](www.linkedin.com/in/alé-robles-rionegro)
-- [Carrd](www.wuom.carrd.co)
+- [LinkedIn](https://www.linkedin.com/in/ale-robles-rionegro)
+- [Public guide and tools](../../../../../README.md#access-wuom)
   
 **Without return, there is extraction.**

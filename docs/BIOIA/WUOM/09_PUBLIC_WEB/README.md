@@ -21,7 +21,7 @@ It organizes access to the architecture, documents, reading organs, applications
 
 **BIOIA / WUOM WEB**
 
-👉 https://bioia-wuom.robles-rionegro.chatgpt.site
+[Open the public website](https://web.bioiawuom.org/?lang=en)
 
 The public web is organized through five entries:
 
@@ -50,7 +50,7 @@ It does not replace:
 - the institutional and European gateway at `bioia.eu`;
 - the documentary depth and version history preserved on GitHub;
 - multilingual documentary navigation on Notion;
-- derived operational tools distributed through Gumroad.
+- [operational tools available through GitHub](../../../../README.md#access-wuom).
 
 It connects these layers and provides a shared public entrance.
 

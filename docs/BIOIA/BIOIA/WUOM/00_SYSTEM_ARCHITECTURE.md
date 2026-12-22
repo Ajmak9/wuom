@@ -406,7 +406,7 @@ Examples:
 * Película Territorial v1
 * LinkedIn publications
 * GitHub documents
-* Gumroad products
+* historical Gumroad products
 
 These emissions are not isolated pieces.
 
@@ -510,8 +510,7 @@ Each return from the territory verifies or corrects.
 The general architecture allows the system to hold itself without confusing origin, orientation, theory, application and sequence.
 
 ```text
-GitHub signals.
-Gumroad delivers.
+GitHub documents the architecture and provides the tools.
 LinkedIn emits.
 The territory verifies.
 ```
