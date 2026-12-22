@@ -5,9 +5,7 @@
 
 ## BIOIA / WUOM Territorial GIS Atlas v1
 
-This document records the public scope of **Annex 01 — Climate Territorial Synthesis 2020–2026**, included in the **BIOIA / WUOM Territorial GIS Atlas v1** package.
-
-The full annex PDF is included in the Gumroad product package.
+This example compares rainfall over matching dates and separates regional conditions from local observations. [Return to the Atlas index](./README.md#application-modules).
 
 ---
 
@@ -65,17 +63,26 @@ The annex focuses on:
 
 ---
 
-## Main Interpretation
+## What the station recorded
 
-The climate-territorial synthesis identifies a relevant transition:
+The original Atlas annex reports these precipitation totals for [AEMET station 9981A, Tortosa (Roquetes)](https://www.aemet.es/es/eltiempo/observacion/ultimosdatos?l=9981A&w=2). The station link identifies the site. The figures below come from section 7 of the annex and have not been independently recalculated from daily records.
 
-**2025 concentrates the strongest thermal signal.**
+| Period, inclusive | Precipitation |
+| --- | ---: |
+| 1 January – 12 June 2025 | 170.4 mm |
+| 1 January – 12 June 2026 | 218.1 mm |
 
-**2026 enters the summer season with more accumulated rainfall than 2025 at the same date.**
+The station recorded **47.7 mm more** over the same dates in 2026. The 2026 series ends on 12 June. A full-year comparison would be premature.
 
-This does not remove the thermal pressure.
+For context, the annex reports 753.4 mm for the whole of 2025, including 174.8 mm on 12 October. That October event falls outside both comparison windows.
 
-It modifies the hydric base with which the territory enters the warm season.
+The temperature indicators also differ. Among complete years in the annex, 2023 had the highest annual mean temperature. In 2025, June–August was warmest and both tropical nights and days reaching at least 35 °C were most frequent.
+
+## What to check in the field
+
+Does the extra rainfall correspond to greater soil moisture or changes in vegetation at the site? Compare observations from the same locations and dates where available. Record differences in ground cover, runoff and sampling conditions. Leave the local effect open if observations are missing.
+
+[Field response](./ANNEX_02_FIELD_RESPONSE/) · [How to compare the two sources](./ANNEX_01_02_INTEGRATION_NOTE.md)
 
 ---
 
@@ -112,9 +119,8 @@ This public README does not expose:
 * sensitive field layers
 * access routes
 * internal GIS methodology
-* complete product documentation
 
-The full applied annex is included only in the Gumroad package.
+Adapted from **BIOIA / WUOM — Territorial GIS Atlas v1**, EVA W — ALÈ · Enigma, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). This summary condenses Annex 01, sections 4–9, and adds the difference between the two rainfall totals and a field question.
 
 ---
 
