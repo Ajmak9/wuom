@@ -715,7 +715,7 @@ From simple examples (decision, project, system, conflict, numeric) to a complet
 
 A minimal written interface to use WUOM through its core structures.
 
-- [ Observation Template](template/observation_template.md)
+- [Observation Template](template/observation_template.md) · [Professional use and covered version](ADDITIONAL_PERMISSIONS.md#scope)
 
 # WUOM Color Lens
 
@@ -1009,6 +1009,8 @@ and sustained interaction.
 WUOM is understood through use, not explanation. 
 
 ## License
+
+[Professional and institutional permissions (CC+ v1.0)](ADDITIONAL_PERMISSIONS.md) cover specific versions of the written observation template and four GIMP files. You may charge for project work under these terms. The grant excludes commercial redistribution of reusable tools.
 
 See the [repository license notice](docs/EVA_W_WUOM_BIOIA/LICENSE.md) and check the notice in each file. The Modular, Matrix, Spherica and Extended geometry PDFs carry individual copyright notices.
 

@@ -12,61 +12,24 @@ Unless otherwise stated, the contents of this repository are licensed under:
 
 ---
 
-## You are free to
+## Copyright permissions
 
-### Share
+Read the [official licence terms](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en). This summary does not change those terms.
 
-Copy and redistribute the material in any medium or format.
+- **Attribution.** When sharing licensed material, credit Daniel Alejandro Robles Rionegro (Alè) and, where applicable, EVA W / WUOM / BIOIA. Retain the required notices, include the licence link, identify the source and indicate changes. Attribution must not imply endorsement.
+- **NonCommercial.** The base licence permits copying, sharing and adaptation for non-commercial purposes.
+- **ShareAlike.** When sharing adapted material under this licence, apply the same licence or a permitted compatible licence. Private adaptations do not have to be published.
 
-### Adapt
+Check individual notices and third-party rights before reuse. Legal exceptions and independent permissions remain available.
 
-Remix, transform and build upon the material.
+## Additional permissions for five templates
 
----
+[Professional and institutional use (CC+), version 1.0](../../ADDITIONAL_PERMISSIONS.md) covers the four specified GIMP templates and the written observation template at the versions linked there. It permits paid project work within its terms. Commercial resale of reusable templates falls outside that additional permission.
 
-## Under the following terms
+## Ethical principles
 
-### Attribution
+The [Code of Ethics](CODE_OF-ETHICS.md) calls for responsible use, respect for people and ecosystems, and a verifiable return to the territory. It rejects extraction without return, surveillance and manipulation. These principles guide practice and do not add restrictions to the Creative Commons licence.
 
-You must give appropriate credit to:
+## Operational recognition
 
-**Daniel Alejandro Robles Rionegro**
-
-and, where applicable, reference the ecosystem:
-
-**EVA W / WUOM / BIOIA**
-
-### NonCommercial
-
-You may not use the material for commercial purposes without explicit permission.
-
-### ShareAlike
-
-If you remix, transform or build upon the material, you must distribute your contributions under the same license.
-
----
-
-## Not permitted
-
-You may not use this material for:
-
-* commercial exploitation without permission;
-* misleading attribution;
-* extraction without return;
-* surveillance or manipulation systems;
-* uses contrary to the EVA W / WUOM / BIOIA Code of Ethics.
-
----
-
-## License reference
-
-Official license text:
-
-https://creativecommons.org/licenses/by-nc-sa/4.0/
-
----
-
-## Author
-
-Daniel Alejandro Robles Rionegro
-EVA W / WUOM / BIOIA ecosystem
+The [Application, Verification and Custody Protocol](../../docs/BIOIA/WUOM/01_EVOLUTIONARY_LINE/05_ARCHITECTURAL_DEPLOYMENT/06_ECOSYSTEMIC_GOVERNANCE_METAARCHITECTURE_EN/10_APPLICATION_VERIFICATION_AND_CUSTODY_PROTOCOL_EN.md) sets out how to assess implementation claims through evidence, independent verification and territorial return. Copyright permission alone provides no certification, affiliation or endorsement.
