@@ -1,4 +1,4 @@
-# WUOM — Universal Operating Model
+# WUOM — World Universal Operating Matrix
 
 <img width="1122" height="1402" alt="WUOM_EN" src="https://github.com/user-attachments/assets/2376e1d4-d5cb-42d2-a141-0e164692fb57" />
 
@@ -57,7 +57,7 @@ Independent empirical contributions are welcome. Agreement with the architecture
 
 ## Identity and disambiguation
 
-WUOM means **Universal Operating Model**.
+WUOM means **World Universal Operating Matrix**. It was previously named Universal Operating Model; the earlier designation remains part of its documented genealogy.
 
 It is a conceptual and operational reading architecture developed by **Daniel Alejandro Robles Rionegro** within the EVA W / WUOM / BIOIA ecosystem.
 
