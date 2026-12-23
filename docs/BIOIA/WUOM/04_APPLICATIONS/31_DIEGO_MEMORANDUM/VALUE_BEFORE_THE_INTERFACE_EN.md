@@ -2,7 +2,7 @@
 
 ![Value Before the Interface — territory, painting, operational architecture and pressure on continuity](VALUE_BEFORE_THE_INTERFACE_EN.png)
 
-**Territory · Painting · Operational architecture in the same time**
+**Territory · Painting · Operational architecture within the same timeframe**
 
 BIOIA / WUOM
 
@@ -10,6 +10,8 @@ BIOIA / WUOM
 **Source:** Robles Rionegro, D. A. (2026). *El valor antes de la interfaz* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.23020840  
 **License:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)  
 **Language:** EN · English translation of the Spanish source, without modification of the original.
+
+**[Read or download the English PDF](VALUE_BEFORE_THE_INTERFACE_EN.pdf)**
 
 ---
 
@@ -108,7 +110,7 @@ Between what exists and what can provide recognition, use, protection or return,
 
 the interface.
 
-EXISTING VALUE → ¿? → INTERFACE → RECOGNITION / USE / PROTECTION → 🔙
+EXISTING VALUE → ? → INTERFACE → RECOGNITION / USE / PROTECTION → 🔙
 
 The problem need not be the non-existence of value.
 
@@ -517,7 +519,7 @@ WHAT ALREADY EXISTS
 
 ↓
 
-¿ COMPATIBLE INTERFACE ?
+COMPATIBLE INTERFACE?
 
 ↓
 
