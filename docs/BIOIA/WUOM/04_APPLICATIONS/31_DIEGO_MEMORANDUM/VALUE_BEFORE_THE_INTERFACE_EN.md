@@ -1,5 +1,7 @@
 # VALUE BEFORE THE INTERFACE
 
+![Value Before the Interface — territory, painting, operational architecture and pressure on continuity](VALUE_BEFORE_THE_INTERFACE_EN.png)
+
 **Territory · Painting · Operational architecture in the same time**
 
 BIOIA / WUOM
@@ -7,7 +9,7 @@ BIOIA / WUOM
 **Author:** Daniel Alejandro Robles Rionegro (Alè)  
 **Source:** Robles Rionegro, D. A. (2026). *El valor antes de la interfaz* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.23020840  
 **License:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)  
-**Language:** EN · English translation of the Spanish source, without modification of the original. The translated cover is not yet incorporated into this text edition.
+**Language:** EN · English translation of the Spanish source, without modification of the original.
 
 ---
 
