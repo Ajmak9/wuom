@@ -1272,12 +1272,17 @@ The ecosystem remains open.
 
 ## BIOIA / WUOM · Abstract 0.1
 
-**Official DOI:** [10.5281/zenodo.21809027](https://doi.org/10.5281/zenodo.21809027)
+**Canonical DOI (all versions):** [10.5281/zenodo.21797250](https://doi.org/10.5281/zenodo.21797250)
 
-The official Zenodo record contains the two public language editions:
+**Current trilingual edition (v4):** [10.5281/zenodo.21825189](https://doi.org/10.5281/zenodo.21825189)
+
+The earlier edition [10.5281/zenodo.21809027](https://doi.org/10.5281/zenodo.21809027) remains a historical reference.
+
+The current Zenodo record contains three public language editions:
 
 - `BIOIA_WUOM_ABSTRACT_0.1_EN.pdf`
 - `BIOIA_WUOM_ABSTRACT_0.1_ES.pdf`
+- `BIOIA_WUOM_ABSTRACT_0.1_CAT.pdf`
 
 GitHub public edition:
 
@@ -1287,8 +1292,7 @@ Public ecosystem:
 
 - [bioiawuom.org](https://bioiawuom.org)
 
-The Zenodo DOI above is the canonical public reference for
-BIOIA / WUOM · Abstract 0.1.
+Use the all-versions DOI for the evolving publication and the version-specific DOI when citing a particular edition.
 
 BIO🐸🌱🐸IA
 
