@@ -77,6 +77,8 @@ BIOIA verifies it in the territory.**
 
 EVA W / WUOM / BIOIA is an independent open research project focused on visual origin, operational reading and situated verification between artificial intelligence, human experience and territory.
 
+BIOIA/WUOM is an operational ecosystemic architecture for horizontal use, oriented towards Cohexistence in continuity. It is an independent not-for-profit project, publicly and freely accessible for autonomous use under its applicable licences.
+
 ---
 
 ## What is WUOM
@@ -163,6 +165,8 @@ WUOM is learned through use.
 ## Access WUOM
 
 Start with the [public BIOIA/WUOM guide](https://web.bioiawuom.org/guia?lang=en). You can use it without a purchase, an AI assistant or a graphics editor.
+
+🥣 [Voluntary support via Ko-fi](https://ko-fi.com/bioiawuom) helps maintain the project and its continuity. No contribution is required for access or use.
   
 ### Notion
 
