@@ -406,7 +406,9 @@ For documentation enquiries, technical issues and collaborations:
 
 Public documentation is shared under **CC BY-NC-SA 4.0**, unless a specific file states otherwise.
 
-Any derivation must preserve:
+The following are operational criteria for recognition of implementations identified as BIOIA/WUOM. They do not add copyright restrictions to legally permitted reuse, adaptation or sharing under the applicable licence, legal exceptions or independent rights. The [CC+ additional permissions](../../../ADDITIONAL_PERMISSIONS.md) apply only to their specified versions and scope.
+
+For operational recognition, implementations must preserve:
 
 1. provenance and context;
 2. limits and uncertainty;
