@@ -44,7 +44,7 @@ It began as a pictorial work and later became the first visible reference point 
 
 ### WUOM
 
-Universal Operating Model.
+World Universal Operating Matrix (previously named Universal Operating Model).
 
 An operational reading architecture for organizing complexity, relations and decision conditions before acting.
 
