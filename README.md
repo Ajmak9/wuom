@@ -79,6 +79,8 @@ EVA W / WUOM / BIOIA is an independent open research project focused on visual o
 
 BIOIA/WUOM is an operational ecosystemic architecture for horizontal use, oriented towards Cohexistence in continuity. It is an independent not-for-profit project, publicly and freely accessible for autonomous use under its applicable licences.
 
+Access is free because ecosystemic continuity is a shared need. The ability to orient oneself and cooperate should not depend on each person’s financial means.
+
 ---
 
 ## What is WUOM
